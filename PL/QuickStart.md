@@ -10,7 +10,7 @@ __Tą paczkę załączamy wszędzie w projekcie gdzie korzystamy z CQRS'a__
 
 Otwieramy __NuGet Package Manager__ zaznaczamy checkbox przy _include prerelease_ i wyszukujemy `Neat.CQRSLite.Contract`
 
-Alternatywnie paczkę można zainstalowac przy użyciu __Package Manager Console__ wpisująć polecenie 
+Alternatywnie paczkę można zainstalować przy użyciu __Package Manager Console__ wpisując polecenie 
 
 ```
 PM> Install-Package Neat.CQRSLite.Contract -IncludePrerelease
@@ -20,13 +20,13 @@ PM> Install-Package Neat.CQRSLite.Contract -IncludePrerelease
 
 Projekt zawiera implementację szyn komend, zapytań i zdarzeń zawartych w kontrakcie. 
 
-__Ta paczka wymagan jest tylko w miejscu inicjalizacji kontenera DI__
+__Ta paczka wymagana jest tylko w miejscu inicjalizacji kontenera DI__
 
 ### Instalacja
 
 Otwieramy __NuGet Package Manager__ zaznaczamy checkbox przy _include prerelease_ i wyszukujemy `Neat.CQRSLite.CQRS`
 
-Alternatywnie paczkę można zainstalowac przy użyciu __Package Manager Console__ wpisująć polecenie 
+Alternatywnie paczkę można zainstalować przy użyciu __Package Manager Console__ wpisując polecenie 
 
 ```
 PM> Install-Package Neat.CQRSLite.CQRS -IncludePrerelease
